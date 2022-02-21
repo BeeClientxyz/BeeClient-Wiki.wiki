@@ -1,1 +1,0 @@
-BeeClient is free minecraft client for server devs and other community
