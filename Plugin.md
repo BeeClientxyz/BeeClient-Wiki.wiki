@@ -5,7 +5,7 @@ Here's an example of sending packet.
 ```java
 PacketContainer packet = new PacketContainer(PacketType.Play.Server.CUSTOM_PAYLOAD);
 packet.getMinecraftKeys().write(0, new MinecraftKey("prefix", "key"));
-packet.getModifier().write(1, new PacketDataSerializer(Unpooled.buffer()).a("Packet data! You can write here everything"));
+packet.getModifier().write(1, new PacketDataSerializer(Unpooled.buffer()).a("Packet data! ✨"));
 try {
     ProtocolLibrary.getProtocolManager().sendServerPacket(player, packet);
 } catch (InvocationTargetException e) {
