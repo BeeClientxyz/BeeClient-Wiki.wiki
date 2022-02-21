@@ -4,7 +4,7 @@ Here's an example of sending packets:
 ```java
 //Here we are creating new PacketContainer of CustomPayload packet
 PacketContainer packet = new PacketContainer(PacketType.Play.Server.CUSTOM_PAYLOAD); 
-//Then, we have to set MinecraftKey of that packet
+//Then, we have to set MinecraftKey of that packet, you have to use lower case here
 packet.getMinecraftKeys().write(0, new MinecraftKey("prefix", "key"));
 //We also need to set packet data, function called 'a' returns PacketDataSerializer with changed string data
 packet.getModifier().write(1, new PacketDataSerializer(Unpooled.buffer()).a("Packet data! ✨"));
