@@ -6,9 +6,9 @@ Here's an example of sending packets:
 PacketContainer packet = new PacketContainer(PacketType.Play.Server.CUSTOM_PAYLOAD); 
 // Then, we have to set MinecraftKey of that packet, you have to use lower case here
 packet.getMinecraftKeys().write(0, new MinecraftKey("prefix", "key"));
-// We also need to set packet data,
-// function called 'a' returns PacketDataSerializer with changed string data.
-// Packet data supports any case, and a lot of characters
+// We also need to set packet data
+// function called 'a' returns PacketDataSerializer with changed string data
+// packet data supports any case, and a lot of characters
 packet.getModifier().write(1, new PacketDataSerializer(Unpooled.buffer()).a("Packet data! ✨"));
 try {
     // And here, we are sending packet to player
